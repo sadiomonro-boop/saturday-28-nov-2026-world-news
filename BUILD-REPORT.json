@@ -33,7 +33,7 @@
   ]
  },
  "checks_passed": "kit local check (worktree, no transcripts yet): 4 passed / 1 failed / 14 skipped \u2014 competition_open PASS, snapshot PASS, license_osi PASS, entrypoint PASS; sole failure transcripts_present (no transcripts uploaded yet; coordinator bundles this session's transcripts before submit)",
- "commit": "c8d6fc0e9dc641363c0eb47b701066dc8e0137f3",
+ "commit": "dee1025bc9ebe77e307ffa06fbe0e63bd059c74b",
  "competition": "news-image-20261128",
  "coordinator_research": {
   "accepting_submissions": true,
