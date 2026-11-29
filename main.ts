@@ -1,7 +1,7 @@
 // THE WORLD IN ONE DAY — Saturday 28 November 2026.
 // Entry program for make.fun competition news-image-20261128.
 //
-// The entry image (entry.png, 1024x1024, 32 stories, 6 continents) was drawn
+// The entry image (entry.png, 1024x1024, 32 stories, 5 continents) was drawn
 // in advance from verified reporting of Saturday 28 November 2026 and ships
 // beside this file. This program's only job is to deliver those exact bytes
 // to the grader's output directory, deterministically, with no network and
@@ -29,12 +29,12 @@ const MAX_BYTES = 1_048_576; // 1 MiB
 const MAX_SIDE = 1024; // pixels
 const PNG_MAGIC = [0x89, 0x50, 0x4e, 0x47, 0x0d, 0x0a, 0x1a, 0x0a];
 
-// Integrity fingerprint of the verified entry image (1024x1024, 309,823 bytes).
+// Integrity fingerprint of the verified entry image (1024x1024, 310,451 bytes).
 // The copy is refused, loudly, if the shipped file ever stops matching it,
 // so a damaged or swapped image can never be submitted silently.
 const EXPECTED_SHA256 =
-  'f00b1e3de52d393f8f6f625b5bef2a5e5d7fdaea4ad038ec8fab4437a4713c69';
-const EXPECTED_BYTES = 309_823;
+  'dd685c2652cdb58c795708f4c69c0a15e3e774dea8d5fe1dd76b840da9e31b20';
+const EXPECTED_BYTES = 310_451;
 const EXPECTED_WIDTH = 1024;
 const EXPECTED_HEIGHT = 1024;
 

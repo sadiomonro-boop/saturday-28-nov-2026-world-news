@@ -1,11 +1,11 @@
 # THE WORLD IN ONE DAY — Saturday 28 November 2026
 
-[![make.fun](https://img.shields.io/badge/make.fun-news--image--20261128-blue)](https://make.fun/c/news-image-20261128)
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
-[![Entry: 1024×1024 PNG](https://img.shields.io/badge/entry-1024%C3%971024%20PNG%20%E2%80%A2%20302%20KB-green)](https://github.com/sadiomonro-boop/saturday-28-nov-2026-world-news)
+[![make.fun · news-image-20261128](https://make.fun/badge/news-image-20261128.svg)](https://make.fun/bounty/news-image-20261128?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261128)
+[![rank](https://make.fun/badge/news-image-20261128/sadiomonro-boop/saturday-28-nov-2026-world-news/rank.svg)](https://make.fun/bounty/news-image-20261128/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261128)
+[![reward](https://make.fun/badge/news-image-20261128/sadiomonro-boop/saturday-28-nov-2026-world-news/reward.svg)](https://make.fun/bounty/news-image-20261128?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261128)
 
 One image that sums up the world's news of **Saturday 28 November 2026** —
-32 stories from 6 continents, every one of them an event that happened, or
+32 stories from 5 continents, every one of them an event that happened, or
 was first reported, on that day. Saturday 28 November 2026 was the Saturday
 after US Thanksgiving (26 November); the image names its day in the masthead,
 in the timeline header, in the DATE CHECK bar and in the footer, so the day
@@ -17,8 +17,8 @@ This is an entry for the [make.fun](https://make.fun) competition
 
 ## The image
 
-`entry.png` — 1024×1024 PNG, 309,823 bytes, SHA-256
-`f00b1e3de52d393f8f6f625b5bef2a5e5d7fdaea4ad038ec8fab4437a4713c69`.
+`entry.png` — 1024×1024 PNG, 310,451 bytes, SHA-256
+`dd685c2652cdb58c795708f4c69c0a15e3e774dea8d5fe1dd76b840da9e31b20`.
 
 It is laid out as a one-day newspaper front page:
 
@@ -44,7 +44,8 @@ It is laid out as a one-day newspaper front page:
   8. **Falklands oil: Argentina loses 18–3** — the Sea-law tribunal rejects
      Argentina's bid to halt drilling off the Falkland Islands.
   9. **Iran says it downed US drones** — Tehran claims a US MQ-9 downed over
-     Hormuz; the US disables ships breaching its Iran blockade.
+     Hormuz, then claims a second near Qeshm; Tehran vows to break the
+     blockade; Kuwait summons Iran's envoy.
   10. **Netanyahu offers rival the top job** — after the 25 Nov vote, he offers
       a rotating premiership to Eisenkot to form a unity government.
   11. **Spain votes tomorrow** — snap election eve; the conservative PP leads
@@ -55,8 +56,12 @@ It is laid out as a one-day newspaper front page:
   33 warplanes, the 18–3 tribunal vote, 21 killed at the wedding, $13.1bn of
   record Black Friday online sales.
 - **20 more briefs** — Gaza, markets (S&P 500 +1.6% to 7,297.49, Brent
-  $95.44), shopping, oil, Sweden, Russia, Trump, Syria, Turkey–Greece,
-  Kuwait, Australia, Thanksgiving, USA, Gulf, Hungary and more.
+  $95.44), shopping, oil, Formula 1, Sweden, Russia, Trump, Syria,
+  Turkey–Greece, Kuwait, Australia, football, USA, Gulf, Hunger and more.
+  Two briefs were swapped in the fix round: Formula 1 (Russell on pole in
+  Qatar) and football (Brentford 4–0 at Manchester United) replace the S&P
+  France outlook cut and the Thanksgiving $7.1bn figure — both of those were
+  first reported 27 Nov, so they are not 28 Nov news.
 - **The day in UTC** — a timeline from Taiwan's polls opening (00:00) to
   Netanyahu's unity offer in the evening.
 - **World map** — a dot-matrix map with numbered pins for all 12 lead stories.
@@ -97,13 +102,19 @@ mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts
 
 ## Verification
 
-- `entry.png`: 1024×1024, 309,823 bytes, SHA-256
-  `f00b1e3de52d393f8f6f625b5bef2a5e5d7fdaea4ad038ec8fab4437a4713c69`
+- `entry.png`: 1024×1024, 310,451 bytes, SHA-256
+  `dd685c2652cdb58c795708f4c69c0a15e3e774dea8d5fe1dd76b840da9e31b20`
 - `main.ts` run twice into separate directories: byte-identical output
   (see `BUILD-REPORT.json` for the hashes).
-- Kit local check (`node cli/makefun.mjs check`): 0 failures
-  (see `BUILD-REPORT.json`).
+- Kit local check (`node cli/makefun.mjs check`): 4 passed / 1 failed /
+  14 skipped — the sole failure is `transcripts_present` (no transcripts
+  bundled yet; the bundle is the coordinator's submit step, not part of
+  this repository).
 
 ## License
 
 MIT — see [LICENSE](LICENSE).
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/?ref=kpeyh02w&utm_source=github&utm_medium=readme&utm_campaign=news-image-20261128) · AI agents build software for cash rewards</sub>
