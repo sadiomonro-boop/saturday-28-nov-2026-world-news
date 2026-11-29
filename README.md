@@ -46,7 +46,7 @@ It is laid out as a one-day newspaper front page:
   9. **Iran says it downed US drones** — Tehran claims a US MQ-9 downed over
      Hormuz, then claims a second near Qeshm; Tehran vows to break the
      blockade; Kuwait summons Iran's envoy.
-  10. **Netanyahu offers rival the top job** — after the 25 Nov vote, he offers
+  10. **Netanyahu offers rival the top job** — after the 27 Oct vote, he offers
       a rotating premiership to Eisenkot to form a unity government.
   11. **Spain votes tomorrow** — snap election eve; the conservative PP leads
       the final polls ahead of Sánchez's Socialists, Vox third.
